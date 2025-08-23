@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8caca; /* рожевий фон */
+  margin: 0;
+  padding: 20px;
+  color: #5a2c00;
+}
+
+.wrapper {
+  border: 2px solid brown;
+  padding: 20px;
+  background-color: #f8caca;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.products-title {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: brown;
+  text-decoration: underline;
+}
+
+.card {
+  background-color: #fffbb0; /* світло-жовтий фон */
+  border: 1px solid orange;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}

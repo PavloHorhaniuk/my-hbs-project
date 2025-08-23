@@ -1,40 +1,10 @@
 import './style.css'
 
-import { products } from "./data.js";
-import Handlebars from "handlebars";
+import Handlebars from 'handlebars';
+import { products } from './js/data.js';
+import templateSource from './templates/product.hbs?raw'; // імпорт як текст
 
-// Імпортуємо шаблон як текст
-import templateSrc from "./template.hbs?raw";
-
-// Компілюємо шаблон
-const template = Handlebars.compile(templateSrc);
-
-// Генеруємо HTML
+const template = Handlebars.compile(templateSource);
 const html = template({ products });
 
-// Додаємо на сторінку
-document.querySelector("#app").innerHTML = html;
-
-// import javascriptLogo from './javascript.svg'
-// import viteLogo from '/vite.svg'
-// import { setupCounter } from './counter.js'
-
-// document.querySelector('#app').innerHTML = `
-//   <div>
-//     <a href="https://vite.dev" target="_blank">
-//       <img src="${viteLogo}" class="logo" alt="Vite logo" />
-//     </a>
-//     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-//       <img src="${javascriptLogo}" class="logo vanilla" alt="JavaScript logo" />
-//     </a>
-//     <h1>Hello Vite!</h1>
-//     <div class="card">
-//       <button id="counter" type="button"></button>
-//     </div>
-//     <p class="read-the-docs">
-//       Click on the Vite logo to learn more
-//     </p>
-//   </div>
-// `
-
-// setupCounter(document.querySelector('#counter'))
+document.getElementById('products-container').innerHTML = html;
